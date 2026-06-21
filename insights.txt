@@ -1,0 +1,116 @@
+# Business Insights
+
+## Executive Summary
+
+The analysis was performed on 928 sales records containing 103 unique orders from 32 customers. Total revenue generated was **$3,355,575.69**.
+
+---
+
+## Product Performance Insights
+
+### 1. Classic Cars dominated sales revenue
+
+Classic Cars generated **$1,267,891.10**, making it the highest-performing product line.
+
+### 2. Vintage Cars secured second position
+
+Vintage Cars contributed **$661,280.74** in revenue, indicating strong customer demand for collectible vehicle products.
+
+### 3. Trains generated the lowest revenue
+
+The Trains product line generated only **$69,253.56**, making it the weakest-performing category.
+
+### Product Line Revenue Ranking
+
+| Rank | Product Line     |       Revenue |
+| ---- | ---------------- | ------------: |
+| 1    | Classic Cars     | $1,267,891.10 |
+| 2    | Vintage Cars     |   $661,280.74 |
+| 3    | Motorcycles      |   $457,495.55 |
+| 4    | Trucks and Buses |   $381,611.77 |
+| 5    | Planes           |   $322,752.74 |
+| 6    | Ships            |   $195,290.23 |
+| 7    | Trains           |    $69,253.56 |
+
+---
+
+## Customer Insights
+
+### 4. Revenue was highly concentrated among a few customers
+
+Mini Gifts Distributors Ltd. generated **$654,858.06**, making it the company's most valuable customer.
+
+### 5. Top customers contributed a significant portion of total revenue
+
+The top five customers were:
+
+| Rank | Customer                     |     Revenue |
+| ---- | ---------------------------- | ----------: |
+| 1    | Mini Gifts Distributors Ltd. | $654,858.06 |
+| 2    | Muscle Machine Inc           | $197,736.94 |
+| 3    | Land of Toys Inc.            | $164,069.44 |
+| 4    | The Sharp Gifts Warehouse    | $160,010.27 |
+| 5    | Online Diecast Creations Co. | $131,685.30 |
+
+### 6. Revenue distribution suggests a Pareto pattern
+
+A small number of customers generated a large share of total revenue, highlighting the importance of customer retention and relationship management.
+
+---
+
+## Geographic Insights
+
+### 7. San Rafael was the strongest-performing city
+
+San Rafael generated **$654,858.06** in revenue and ranked first among all cities.
+
+### 8. NYC ranked second
+
+New York City generated **$560,787.77** in revenue, demonstrating strong sales performance.
+
+### 9. Revenue was concentrated in a few key locations
+
+The top five cities contributed a substantial portion of overall sales revenue:
+
+| Rank | City        |     Revenue |
+| ---- | ----------- | ----------: |
+| 1    | San Rafael  | $654,858.06 |
+| 2    | NYC         | $560,787.77 |
+| 3    | New Bedford | $207,874.86 |
+| 4    | Brickhaven  | $165,255.20 |
+| 5    | San Jose    | $160,010.27 |
+
+---
+
+## Strategic Recommendations
+
+### Product Strategy
+
+* Continue prioritizing Classic Cars and Vintage Cars as core revenue drivers.
+* Investigate low-performing categories such as Trains to determine whether marketing efforts or product portfolio adjustments are needed.
+
+### Customer Strategy
+
+* Focus on retaining high-value customers, particularly Mini Gifts Distributors Ltd.
+* Develop loyalty programs for top customers to reduce revenue concentration risk.
+
+### Geographic Strategy
+
+* Increase sales and marketing efforts in high-performing cities such as San Rafael and NYC.
+* Analyze lower-performing regions to identify growth opportunities.
+
+---
+
+## SQL Techniques Demonstrated
+
+This project utilized:
+
+* Aggregate Functions
+* GROUP BY and HAVING
+* Common Table Expressions (CTEs)
+* DENSE_RANK()
+* ROW_NUMBER()
+* LAG()
+* Running Totals using Window Functions
+
+These techniques enabled advanced business reporting and sales performance analysis using SQL.
